@@ -1,16 +1,16 @@
 """One Star, No Mercy.
 
-Draft thinking: a review, not a morning joke, so it needs the verdict up
-front and this exact clock's crimes after it. Calling it a medieval
-air-raid siren makes the 6:30 shriek an act of war, and the smug glow
-beside a decorative snooze button is the insult after the injury.
+Revision: star-review format up front, exact time, first-person scene.
+The medieval air-raid siren declares war on a specific dream at 6:30,
+and the second beat is the betrayal: the snooze button did not fail,
+it just watched, glowing.
 """
 
 import os
 
 ENTRY = (
-    "One star: this medieval air-raid siren declares war at 6:30, then "
-    "glows smugly beside its purely decorative snooze button."
+    "★☆☆☆☆ At 6:30 this medieval air-raid siren declared war on my "
+    "dream; the snooze button just watched, glowing."
 )
 
 

@@ -6,6 +6,6 @@
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5) "Funniest One-Line Alarm Clock Review".
 
-This is a review of one specific clock, not mornings in general: a medieval air-raid siren that declares war at 6:30, glows smugly afterwards, and offers a snooze button that turns out to be purely decorative. Giving it one star up front makes the rest read like evidence, and the war is the twist, because the clock does not merely wake you, it mobilizes against you and then sits there glowing about it.
+Star-review format, one filled star and four empty ones, then the evidence: at 6:30 this medieval air-raid siren declared war on a specific dream. The second beat is the betrayal, because the snooze button did not break or fail, it just watched, glowing, like a bystander who had already picked a side.
 
 Run `python3 main.py` and it writes the line to `/output/entry.txt`.
